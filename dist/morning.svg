@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230">
+<defs><linearGradient id="a"><stop stop-color="#dff2e9"/><stop offset="1" stop-color="#dff2e9" stop-opacity="0"/></linearGradient></defs>
+<circle cx="319" cy="103" r="74" fill="#ffd173"/>
+<path fill="#fffdf4" d="M101 80q4-12 24-12 17-39 50-7 33-5 36 19M372 59q10-19 30-14 22-34 48-4 23-4 33 18"/>
+<path d="M0 159Q114 78 238 135T520 89V230H0" fill="#a4d7bc"/>
+<path d="M0 192Q117 216 294 128Q410 76 520 140V230H0" fill="#72b99d"/>
+<path d="M0 194Q125 121 285 177T520 142V230H0" fill="#38957c"/>
+<path d="M0 218Q145 180 316 191T520 167V230H0" fill="#196957"/>
+<path d="M213 48q7-3 13 4 3-9 11-9m-49-11q6-2 10 3 2-6 9-7m242 61q6-4 11 1 2-7 10-8" stroke="#216455" fill="none" stroke-width="2.7" stroke-linecap="round"/>
+<g fill="#144e45"><path d="M445 230Q390 201 398 139Q442 147 449 206Q432 115 480 87Q496 134 459 189Q493 130 529 135Q514 179 469 202Q503 183 527 196V230"/>
+<ellipse cx="314" cy="210" rx="160" ry="11" opacity=".4"/></g>
+<g transform="rotate(-5 258 185)"><rect x="162" y="177" width="186" height="29" rx="7" fill="#173f47"/><path d="M172 182H337V201H172Q165 192 172 182" fill="#fff6d7"/><path d="M180 190H310M194 196H324" stroke="#e5cc9b" stroke-width="2"/><path d="M211 190h15v28l-8-6-7 6" fill="#e76541"/></g>
+<rect x="179" y="148" width="160" height="29" rx="7" fill="#e26c40"/><rect x="193" y="153" width="148" height="19" rx="3" fill="#ffedbf"/><path d="M204 160H320M219 165H329" stroke="#d9bc83" stroke-width="2"/>
+<path d="M245 138l87-30 3 8-88 29-20 1Z" fill="#ffbb36"/><path d="M227 146l8-4 1 4" fill="#173f47"/>
+<path d="M394 148C451 122 452 190 395 186" stroke="#fff6db" stroke-width="12" fill="none"/>
+<path d="M307 133H409Q410 205 378 207H339Q308 200 307 133" fill="#fff8df"/><ellipse cx="358" cy="133" rx="51" ry="10" fill="#fffcf1"/><ellipse cx="358" cy="135" rx="45" ry="7" fill="#914623"/>
+<path d="M344 115c11-17-17-19-3-41m26 38c16-27-15-23 2-55" stroke="white" stroke-linecap="round" fill="none" stroke-width="5"/>
+<circle cx="358" cy="172" r="13" fill="#f9ab32"/><path d="M358 150v5m0 34v5m-22-22h5m34 0h5m-37-15 4 4m22 22 4 4m-30 0 4-4m22-22 4-4" stroke="#f9ab32" stroke-width="3" stroke-linecap="round"/>
+<rect width="160" height="230" fill="url(#a)"/></svg>
